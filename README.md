@@ -5,6 +5,7 @@ An estimator opens an RFQ with part details already read from the customer's ema
 costs each part at 2 or 3 volumes from one rate master, and the sales head approves large quotes.
 Every saved quote remembers the exact rates it used.
 
+- **Live demo:** https://quoteflow-opal.vercel.app (demo logins below)
 - **Stack:** Next.js (App Router) and TypeScript, Postgres, plain CSS. No ORM; SQL is in `src/lib/services.ts`.
 - **Costing is fixed formulas** in `src/lib/costing.ts`, never AI. AI/rules only pre-fill values, and nothing
   is trusted until the estimator accepts it.

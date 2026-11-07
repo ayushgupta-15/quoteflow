@@ -1,7 +1,7 @@
 # QuoteFlow: running, deploying and trying it
 
-- **GitHub:** {{REPO_URL}}
-- **Live app:** {{LIVE_URL}}
+- **GitHub:** https://github.com/ayushgupta-15/quoteflow
+- **Live app:** https://quoteflow-opal.vercel.app
 
 ## Demo logins (for the reviewer)
 
@@ -28,7 +28,7 @@ All three users share one demo password: `Demo@1234`. They exist only in the dem
 Needs Node 20.9 or newer and a Postgres 14+ server.
 
 ```bash
-git clone {{REPO_URL}}
+git clone https://github.com/ayushgupta-15/quoteflow
 cd quoteflow
 npm install
 cp .env.example .env
